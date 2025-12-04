@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Helping Hands - Non-Profit Organization</title>
+  <style>
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0 10%;
+    background: linear-gradient(to bottom, #fff8dc, #fff);
+  }
+
+  h1 {
+    text-shadow: 2px 2px 4px #c8e6c9;
+    background-color: rgba(0, 128, 0, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  hr {
+    border: 0;
+    height: 2px;
+    background: linear-gradient(to right, #8bc34a, #4caf50, #8bc34a);
+    margin: 25px 0;
+  }
+
+  p, li {
+    font-size: 25px;
+    line-height: 1.6;
+  }
+
+  ul li {
+    margin: 8px 0;
+  }
+
+  table {
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  th {
+    background-color: orange;
+    color: white;
+    text-transform: uppercase;
+  }
+
+  td {
+    font-size: 20px;
+    background-color: #e8f5e9;
+  }
+
+  input, select, textarea {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 6px;
+    font-size: 15px;
+  }
+
+  input[type="submit"], input[type="reset"] {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+  }
+
+  input[type="submit"]:hover, input[type="reset"]:hover {
+    background-color: #2e7d32;
+  }
+
+  form {
+    background-color: rgba(255, 255, 240, 0.8);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  }
+
+  img {
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  }
+
+  a {
+    color: darkblue;
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: #006400;
+    text-decoration: underline;
+  }
+
+  footer {
+    margin-top: 30px;
+    background-color: #f1f8e9;
+    padding: 15px;
+    border-radius: 10px;
+  }
+</style>
+</head>
+<body bgcolor="lightyellow">
+
+  <h1 align="center" style="color:darkgreen;">🤝 Helping Hands Organization 🤝 </h1>
+  <h3 align="center">Together, we can make the world a better place 🌍</h3>
+  <hr>
+
+  <div align="center">
+    <img src="ngo1.jpg" width="900" height="600" alt="Helping Hands Banner">
+  </div>
+  <hr>
+  <h2 style="color:darkblue;">🌟 Our Mission</h2>
+  <p>
+    Helping Hands is a non-profit organization dedicated to improving the lives of underprivileged children, 
+    supporting education, healthcare, and community welfare. We believe that every small act of kindness can create 
+    a big impact. Our volunteers and donors are the backbone of our initiatives.
+  </p>
+
+  <ul>
+    <li>Provide food and shelter for homeless families</li>
+    <li>Support education for rural children</li>
+    <li>Organize health camps and awareness programs</li>
+    <li>Empower women through skill development</li>
+  </ul>
+  <hr>
+  <h2 style="color:brown;">📅 Upcoming Events</h2>
+  <table border="1" cellpadding="10" cellspacing="0" align="center" bgcolor="lightcyan">
+    <tr bgcolor="orange">
+      <th>Event Name</th>
+      <th>Date</th>
+      <th>Location</th>
+      <th>Description</th>
+    </tr>
+    <tr>
+      <td>Food Donation Drive</td>
+      <td>December 10, 2025</td>
+      <td>Delhi</td>
+      <td>Distributing food packets to families in need.</td>
+    </tr>
+    <tr>
+      <td>Health Camp</td>
+      <td>January 15, 2026</td>
+      <td>Lucknow</td>
+      <td>Free medical check-ups for children and elderly.</td>
+    </tr>
+    <tr>
+      <td>Education Fair</td>
+      <td>February 8, 2026</td>
+      <td>Mumbai</td>
+      <td>Helping rural students connect with educational programs.</td>
+    </tr>
+  </table>
+  <hr>
+  <h2 style="color:darkred;">💰 Make a Donation</h2>
+  <p>Your contribution can help transform lives. Fill the form below to donate securely:</p>
+  <form>
+    <label><b>Full Name:</b></label><br>
+    <input type="text" name="fullname" size="40"><br><br>
+
+    <label><b>Email:</b></label><br>
+    <input type="email" name="email" size="40"><br><br>
+
+    <label><b>Donation Amount (₹):</b></label><br>
+    <input type="number" name="amount" min="100" step="100"><br><br>
+
+    <label><b>Donation Type:</b></label><br>
+    <input type="radio" name="type" value="one-time"> One-time
+    <input type="radio" name="type" value="monthly"> Monthly
+    <input type="radio" name="type" value="yearly"> Yearly
+    <br><br>
+
+    <label><b>Payment Method:</b></label><br>
+    <select>
+      <option>UPI</option>
+      <option>Credit Card</option>
+      <option>Debit Card</option>
+      <option>Net Banking</option>
+    </select><br><br>
+
+    <input type="submit" value="Donate Now">
+    <input type="reset" value="Clear">
+  </form>
+  <hr>
+  <h2 style="color:darkmagenta;">🙋‍♂️ Become a Volunteer</h2>
+  <p>Join our team of passionate volunteers and make a difference. Please fill in your details below:</p>
+  <form>
+    <label><b>Name:</b></label><br>
+    <input type="text" name="vname" size="40"><br><br>
+
+    <label><b>Age:</b></label><br>
+    <input type="number" name="vage" min="15" max="80"><br><br>
+
+    <label><b>Gender:</b></label><br>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other<br><br>
+
+    <label><b>City:</b></label><br>
+    <input type="text" name="vcity" size="30"><br><br>
+
+    <label><b>Preferred Volunteering Area:</b></label><br>
+    <input type="checkbox" name="area" value="education"> Education
+    <input type="checkbox" name="area" value="health"> Health
+    <input type="checkbox" name="area" value="fundraising"> Fundraising
+    <input type="checkbox" name="area" value="events"> Events
+    <br><br>
+
+    <label><b>Tell us why you want to join:</b></label><br>
+    <textarea rows="4" cols="50" placeholder="Write here..."></textarea><br><br>
+
+    <input type="submit" value="Submit Application">
+    <input type="reset" value="Clear">
+    <br>
+    <br>
+    <img src="ngo2.gif" width="483" height="600" alt="Thank You GIF">
+  </form>
+  <hr>
+  <h2 style="color:darkblue;">🌐 Connect With Us</h2>
+  <p>Email: <a href="mailto:help@helpinghands.org">help@helpinghands.org</a></p>
+  <p>Visit: <a href="https://www.unicef.org" target="_blank">UNICEF (Inspiration Partner)</a></p>
+  <p>Follow us on: 
+    <a href="https://www.instagram.com" target="_blank">Instagram</a> |
+    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+  </p>
+
+  <hr>
+  <p align="center"><b>© 2025 Helping Hands Foundation | All Rights Reserved</b></p>
+
+</body>
+</html>
